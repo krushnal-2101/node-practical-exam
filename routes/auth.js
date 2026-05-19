@@ -9,3 +9,4 @@ router.post('/logout', authCtrl.logout);
 router.get('/me', verifyToken, authCtrl.me);
 
 export default router;
+    

@@ -58,7 +58,7 @@ const deleteProduct = async (req, res) => {
     const product = await Product.findById(req.params.id);
     if (!product) return res.status(404).json({ message: 'Not found' });
     if (req.user.role !== 'admin' && product.owner.toString() !== req.user.id) return res.status(403).json({ message: 'Forbidden' });
-    await product.remove();
+    await product.deleteOne();
     await User.findByIdAndUpdate(product.owner, { $pull: { products: product._id } });
     res.json({ message: 'Deleted' });
   } catch (err) {
