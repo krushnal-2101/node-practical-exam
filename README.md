@@ -1,8 +1,3 @@
-
-
-https://github.com/user-attachments/assets/648c362a-414d-4e6d-8b89-34c752c210d1
-
-
 # Practical Exam Node.js Project
 
 A full-stack Node.js REST API with Express, MongoDB, JWT authentication, and role-based access control (RBAC).
@@ -637,5 +632,3 @@ For issues or questions, check:
 ---
 
 **Happy coding! 🚀**
-
-
